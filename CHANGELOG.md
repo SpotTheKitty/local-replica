@@ -2,6 +2,13 @@
 
 # Changelog
 
+## [0.4.2](https://github.com/lobehub/local-replica/compare/v0.4.1...v0.4.2) (2026-12-05)
+
+
+### ⚡ Performance Improvements
+
+* **engine**: Skip the storage read when memory already holds the entry, closes [#17](https://github.com/lobehub/local-replica/issues/17) ([7d1c80f](https://github.com/lobehub/local-replica/commit/7d1c80f))
+
 ## [0.4.1](https://github.com/lobehub/local-replica/compare/v0.4.0...v0.4.1) (2026-11-18)
 
 
